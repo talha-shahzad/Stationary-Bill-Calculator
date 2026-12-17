@@ -48,8 +48,8 @@ stationary-object-detection/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/stationary-object-detection.git
-cd stationary-object-detection
+git clone https://github.com/talha-shahzad/Stationary-Bill-Calculator.git
+cd Stationary-Bill-Calculator
 ```
 
 ### 2. Install Dependencies
